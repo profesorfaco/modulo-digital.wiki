@@ -1,6 +1,10 @@
 **JavaScript es un lenguaje de programación con el que se pueden escribir secuencias de instrucciones con las que una computadora realizará una tarea determinada desde y para una página web**. Por ejemplo, con JavaScript puedo preguntarle al computador qué hora es, para saludar a quien visite con un *buenos días*, *buenas tardes* o *buenas noches*.
 
-Otros lenguajes que se explican en este wiki son descriptivos. Esta diferencia exige pasar desde estructuras básicas para describir (como el elemento HTML o la regla CSS) hacia estructuras más complejas para instruir, donde corresponde aprender sobre [declaración de variables y tipos de datos](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Grammar_and_Types), [declaraciones de control de flujo](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Control_flow_and_error_handling), [declaraciones para bucles](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration), etc.  
+Otros lenguajes que se explican en este wiki son descriptivos. Esta diferencia exige pasar desde estructuras básicas para describir (como el elemento HTML o la regla CSS) hacia estructuras más complejas para instruir. Aquí podrían considerarse, por ejemplo, las: 
+
+- [declaración de variables y tipos de datos](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Grammar_and_Types);
+- [declaraciones de control de flujo](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Control_flow_and_error_handling); y
+- [declaraciones para bucles](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Loops_and_iteration)
 
 Para no perderse en detalles, conviene saber que el modo de escribir una secuencia de instrucción en JavaScript dependerá de su propia lógica, la *library* (biblioteca) en la que nos apoyemos o el *framework* (marco de aplicaciones) en el que se pueda basar todo el trabajo. 
 
