@@ -29,5 +29,3 @@ Un tercer ejemplo:
 ```
 
 El tercer ejemplo toma algo de los dos anteriores. Se trata de un elemento HTML `<img>` cuyo atributo no va por un recurso independiente, sino que aprovecha su propia data (que es código SVG con un ajuste en los signos `<` y `>`).
-
-**Para completar esta breve introducción a SVG, conviene que aproveches [la bibliografía compartida en la carpeta Drive del curso](https://drive.google.com/drive/folders/18vvyh5C1yRzpyAEQcksETTfla92thmDR?usp=sharing)**.
