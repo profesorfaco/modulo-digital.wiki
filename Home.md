@@ -1,1 +1,1 @@
-Welcome to the digital wiki!
+Bienvenidos a este wiki! Aquí encontrarás algunas referencias acerca de código fuente.
