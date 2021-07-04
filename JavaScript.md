@@ -6,9 +6,9 @@ Para no perderse en detalles, conviene saber que el modo de escribir una secuenc
 
 Aquí podemos imaginar que una *library* es como una selección de ingredientes listos para poder preparar determinado tipo de comida sin necesidad de ser cocinero experto. Pero el *framework* se parece más a una cocina:
 
-- Hay *libraries* de JavaScript tales como [chartist.js](http://gionkunz.github.io/chartist-js/), [charts.js](https://www.chartjs.org/) y [d3.js](https://d3js.org/) con las que podemos hacer gráficos interactivos. Hay otras como [leaflet.js](https://leafletjs.com/) y [kartograph.js](https://kartograph.org/docs/kartograph.js/) nos permiten trabajar con mapas. Podríamos seguir nombrando ejemplos, pero es difícil acotar un listado justo, porque las posibilidades son muchas: https://www.javascripting.com/ 
+- Hay *libraries* de JavaScript tales como [charts.js](https://www.chartjs.org/) con las que podemos hacer gráficos interactivos. Hay otras como [leaflet.js](https://leafletjs.com/) y [kartograph.js](https://kartograph.org/docs/kartograph.js/) que nos permiten trabajar con mapas. Podríamos seguir nombrando ejemplos, pero es difícil acotar un listado justo, porque las posibilidades son muchas: https://www.javascripting.com/ 
 
-- Los *frameworks* son *libraries* que tienen por objetivo facilitar la creación de aplicaciones complejas, ofreciendo opciones para construirlas de forma más previsible y homogénea, lo que favorece su crecimiento iterativo e incremental. Ejemplos de *framework* son [react.js](https://reactjs.org/) y [vue.js](https://v3.vuejs.org/). Debido a su complejidad, los *frameworks* no serán asunto de este optativo.
+- Los *frameworks* son *libraries* que tienen por objetivo facilitar la creación de aplicaciones complejas, ofreciendo opciones para construirlas de forma más previsible y homogénea, lo que favorece su crecimiento iterativo e incremental. Ejemplos de *framework* son [react.js](https://reactjs.org/) y [vue.js](https://v3.vuejs.org/). 
 
 Para complementar esta introducción, conviene echarle un vistazo a: 
 
